@@ -16,16 +16,14 @@ Kit de compilación (`.pnk`) para jugar a tu propia copia del juego en un móvil
 - **Sonido:** la música ya no debería retrasarse respecto a las notas cuando bajan los FPS.
 - **Gráficos:** usa los ajustes más recientes de la app, que evitan destellos negros y texturas perdidas vistos en otros juegos.
 
-Los dos cambios se probaron con la versión 1.0.6 del juego. Con este kit, que es para la 1.0.0, **aún no se ha jugado**. Si vienes de otra versión del kit, la app te pedirá compilar el juego otra vez. Si algo va peor, vuelve a la [1.0.1](https://github.com/DanyTech871/diva-mega-mix-kit/releases/tag/v1.0.1) y cuéntalo.
+La 1.0.2 ya se ha jugado en un POCO F7. Las mejoras de sonido y gráficos se comprobaron a fondo con la versión 1.0.6 del juego, no con la 1.0.0 de este kit. Si vienes de otra versión del kit, la app te pedirá compilar el juego otra vez. Si algo va peor, vuelve a la [1.0.1](https://github.com/DanyTech871/diva-mega-mix-kit/releases/tag/v1.0.1) y cuéntalo.
 
 ## Estado
 
-Pruebas con versiones anteriores del kit:
-
-| Móvil | Driver | Resultado |
-|---|---|---|
-| Snapdragon 8s Gen 4 (Adreno 825), kit 1.0.0 | sin anotar | Funciona bien |
-| POCO F6, Snapdragon 8s Gen 3 (Adreno 735) | Turnip T31v2 | 60 FPS y buen rendimiento. Los vídeos de fondo se congelan y hay algunos errores gráficos |
+| Móvil | Kit | Driver | Resultado |
+|---|---|---|---|
+| POCO F7: Snapdragon 8s Gen 4 (Adreno 825), 12 GB, Android 17 | 1.0.2 | Turnip T31v2 | Se instala, compila y se juega. Los vídeos de fondo se congelan |
+| POCO F6: Snapdragon 8s Gen 3 (Adreno 735) | Anterior a la 1.0.2 | Turnip T31v2 | 60 FPS y buen rendimiento. Los vídeos de fondo se congelan y hay algunos errores gráficos, aún sin detallar |
 
 En los demás móviles está sin probar.
 
@@ -33,7 +31,9 @@ En los demás móviles está sin probar.
 
 En las canciones que llevan un vídeo de fondo en lugar de escenario 3D, como *Gaikotsu Gakudan to Riria*, el vídeo se para y la canción sigue. No es por tu móvil ni por el driver: el reproductor del juego se bloquea con la forma en que la app le entrega las imágenes.
 
-La corrección ya está hecha, pero **todavía no está en este kit** y falta probarla en un móvil. Cambia dos instrucciones del juego, y la app solo acepta esos cambios en kits firmados del catálogo oficial. Mientras tanto, evita esas canciones.
+**La corrección ya existe y funciona en un POCO F7, pero todavía no puede ir en este kit.** Cambia dos instrucciones del juego, y la app solo acepta esos cambios en kits firmados del catálogo oficial.
+
+Lo mejor para todos es que lo arregle la propia app, y [ya está propuesto](https://github.com/igawa6/peanuts-native/pull/3341). Cuando salga una versión de la app que lo incluya, este kit se actualizará para usarlo. Mientras tanto, evita esas canciones.
 
 ## Qué necesitas
 
@@ -61,7 +61,7 @@ La corrección ya está hecha, pero **todavía no está en este kit** y falta pr
 | 8s Gen 4, 8 Gen 5, 8 Elite, 8 Elite Gen 5 | 825 a 840 | Turnip T30, Turnip Gen8 V41 o el de fábrica (**System**) |
 | 8 Elite Gen 6 y Extreme | 845, 850 | Primero el de fábrica (**System**) |
 
-- Este juego solo se ha probado en las Adreno 825 y 735. El resto de la tabla sale de pruebas de otros juegos.
+- Este juego solo se ha probado en las Adreno 825 y 735, las dos con **Turnip T31v2**. El resto de la tabla sale de pruebas de otros juegos.
 - **T30** está en **Mr. Purple Turnip** como `turnip_mrpurple_T30-toasted`. Si no lo ves, toca **Show older releases**.
 - **V41** está en **StevenMXZ Turnip and Qualcomm** como `Turnip_Gen8_V41.zip`.
 - **Evita T29 y T31v1** en Android 15 o anterior: no se cargan. Con T31 a secas puede salir un brillo de colores en los puntos de luz: usa T31v2 o T30.
