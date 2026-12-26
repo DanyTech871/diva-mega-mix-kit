@@ -6,14 +6,34 @@ Kit de compilación (`.pnk`) para jugar a tu propia copia del juego en un móvil
 
 | | |
 |---|---|
-| Archivo | [`01001CC00FA1A000-1.0.1.pnk`](01001CC00FA1A000-1.0.1.pnk) |
+| Archivo | [`01001CC00FA1A000-1.0.2.pnk`](01001CC00FA1A000-1.0.2.pnk) |
 | Versión del juego | 1.0.0, sin actualización |
 | App | Peanuts Native 0.2.3 o posterior |
-| SHA-256 | `f94a135168257e32321ffafb329113fb170361481ad4b468b79d49712e7e18bc` |
+| SHA-256 | `981efefd4b7b31288e1489d9d72487946a0f7e1578304b59fead182012774fb3` |
+
+## Novedades de la 1.0.2
+
+- **Sonido:** la música ya no debería retrasarse respecto a las notas cuando bajan los FPS.
+- **Gráficos:** usa los ajustes más recientes de la app, que evitan destellos negros y texturas perdidas vistos en otros juegos.
+
+Los dos cambios se probaron con la versión 1.0.6 del juego. Con este kit, que es para la 1.0.0, **aún no se ha jugado**. Si vienes de otra versión del kit, la app te pedirá compilar el juego otra vez. Si algo va peor, vuelve a la [1.0.1](https://github.com/DanyTech871/diva-mega-mix-kit/releases/tag/v1.0.1) y cuéntalo.
 
 ## Estado
 
-Probado **solo en un Snapdragon 8s Gen 4 (Adreno 825)**, con el kit 1.0.0: funciona bien. La 1.0.1 solo cambia qué driver se elige en los móviles con un driver de fábrica antiguo, y aún no se ha jugado con ella. En los demás móviles está sin probar.
+Pruebas con versiones anteriores del kit:
+
+| Móvil | Driver | Resultado |
+|---|---|---|
+| Snapdragon 8s Gen 4 (Adreno 825), kit 1.0.0 | sin anotar | Funciona bien |
+| POCO F6, Snapdragon 8s Gen 3 (Adreno 735) | Turnip T31v2 | 60 FPS y buen rendimiento. Los vídeos de fondo se congelan y hay algunos errores gráficos |
+
+En los demás móviles está sin probar.
+
+### Fallo conocido: los vídeos (MV) se congelan
+
+En las canciones que llevan un vídeo de fondo en lugar de escenario 3D, como *Gaikotsu Gakudan to Riria*, el vídeo se para y la canción sigue. No es por tu móvil ni por el driver: el reproductor del juego se bloquea con la forma en que la app le entrega las imágenes.
+
+La corrección ya está hecha, pero **todavía no está en este kit** y falta probarla en un móvil. Cambia dos instrucciones del juego, y la app solo acepta esos cambios en kits firmados del catálogo oficial. Mientras tanto, evita esas canciones.
 
 ## Qué necesitas
 
@@ -41,10 +61,10 @@ Probado **solo en un Snapdragon 8s Gen 4 (Adreno 825)**, con el kit 1.0.0: funci
 | 8s Gen 4, 8 Gen 5, 8 Elite, 8 Elite Gen 5 | 825 a 840 | Turnip T30, Turnip Gen8 V41 o el de fábrica (**System**) |
 | 8 Elite Gen 6 y Extreme | 845, 850 | Primero el de fábrica (**System**) |
 
-- Este juego solo se ha probado en la Adreno 825. El resto de la tabla sale de pruebas de otros juegos.
+- Este juego solo se ha probado en las Adreno 825 y 735. El resto de la tabla sale de pruebas de otros juegos.
 - **T30** está en **Mr. Purple Turnip** como `turnip_mrpurple_T30-toasted`. Si no lo ves, toca **Show older releases**.
 - **V41** está en **StevenMXZ Turnip and Qualcomm** como `Turnip_Gen8_V41.zip`.
-- **Evita T29 y T31v1** en Android 15 o anterior: no se cargan.
+- **Evita T29 y T31v1** en Android 15 o anterior: no se cargan. Con T31 a secas puede salir un brillo de colores en los puntos de luz: usa T31v2 o T30.
 
 ## Si algo falla
 
@@ -57,10 +77,12 @@ Justo después del fallo, mantén pulsada la carátula › **Help** › **Share 
 
 Si te funciona, cuéntalo también: así sabremos en qué móviles va. No subas nunca el juego, las claves ni el firmware.
 
+**Si se cuelga en un 865 o 870 con Turnip:** en el juego, ve a **Advanced › Advanced switches**, busca `DM_VK_TU_FLUSHALL` y ponlo a `1`. Baja un poco el rendimiento. En la versión 1.0.6 del juego quitó los cuelgues; en la 1.0.0 está sin probar.
+
 ## Licencia y créditos
 
 [GPL-3.0](LICENSE) (`GPL-3.0-only`). El `.pnk` es un ZIP con archivos de texto: su contenido es también su código fuente.
 
-Hecho con las herramientas y el formato de [Peanuts Native](https://github.com/igawa6/peanuts-native) y [peanuts-kits](https://github.com/davdxpx/peanuts-kits), de igawa6, davdxpx y colaboradores.
+Hecho con las herramientas y el formato de [Peanuts Native](https://github.com/igawa6/peanuts-native) y [peanuts-kits](https://github.com/davdxpx/peanuts-kits), de igawa6, davdxpx y colaboradores. La causa de los vídeos congelados la encontró [mnrv-pantheon](https://github.com/igawa6/peanuts-native/pull/3341) en la versión 1.0.6 del juego.
 
 Kit no oficial. No tiene relación con SEGA, Crypton Future Media, Nintendo ni con esos proyectos. Los nombres pertenecen a sus dueños.
